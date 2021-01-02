@@ -42,3 +42,8 @@ License: the AGPL-3.0 License
 Year: 2020-2021  
 © Anime no Sekai  
 © Project Erina 2020-2021  
+
+
+
+*Previous*: [**Contribute**](https://github.com/Animenosekai/Project_Erina/wiki/Contribute)  
+*Home*: [**Credits**](https://github.com/Animenosekai/Project_Erina/wiki)
