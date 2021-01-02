@@ -32,3 +32,6 @@ You can define your ErinaAPI endpoints to be private under the `Config` section 
 
 When the `Public API` configuration is turned off, you will need to use a key in order to use the APIs.
 You can issue and manage all of your keys in the `API` section of ErinaAdmin.
+
+*Previous*: [**How does it work?**](https://github.com/Animenosekai/Project_Erina/wiki/How-does-it-work%3F)  
+*Next*: [** Installation**](https://github.com/Animenosekai/Project_Erina/wiki/Installation)
