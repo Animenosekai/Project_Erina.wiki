@@ -45,3 +45,6 @@ Example: `.erina search Kakegurui`
 On LINE, you can use two commands other than the `what anime is this?` question.
 - anime_info <anime title>: searches for a specific anime informations
 - anime_description <anime title>: searches for the whole description of the given anime
+
+*Previous*: [**Home**](https://github.com/Animenosekai/Project_Erina/wiki)  
+*Next*: [**How does it work?**](https://github.com/Animenosekai/Project_Erina/wiki/How-does-it-work%3F)
