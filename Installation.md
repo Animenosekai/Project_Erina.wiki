@@ -26,3 +26,7 @@ Also, the default configuration are set to "0.0.0.0" for the host and `{{PORT}}`
 Due to Heroku's limitations, make sure to backup your data frequently (for example by adding the git headers to your clone of the repo on your server and pull and pushing the changes frequently) because Heroku restarts the server at least once a day which will delete all of the caches and the updates. Moreover, the restart may break file dependent operations like Twitter mentions, Direct Messaging, clean restart.
 
 If you really need to restart, try restarting only the process first by restarting from your ErinaAdmin Config page.
+
+
+*Previous*: [**API**](https://github.com/Animenosekai/Project_Erina/wiki/API)  
+*Next*: [**ErinaAdmin**](https://github.com/Animenosekai/Project_Erina/wiki/ErinaAdmin)
