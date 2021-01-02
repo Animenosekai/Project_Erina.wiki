@@ -17,7 +17,9 @@ If you logged out or want to refresh your token, you will need to go to this pag
 Enter your password and submit, the page should redirect you to ErinaAdmin.
 
 ### Logout `/erina/admin/*`
-![Erina — Logout](https://i.imgur.com/7D2zF57.png) If you want to revoke the access to ErinaAdmin with the current access token, logout using the `Log out` option on the sidebar.  
+![Erina — Logout](https://i.imgur.com/rgOLO7e.png)
+
+If you want to revoke the access to ErinaAdmin with the current access token, logout using the `Log out` option on the sidebar.  
 The current token will be revoked and you will be redirected to the login page.
 
 
