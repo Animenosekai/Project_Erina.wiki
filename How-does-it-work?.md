@@ -96,3 +96,7 @@ Erina uses [Cosine Similarity](https://en.wikipedia.org/wiki/Cosine_similarity) 
 
 ### LINE
 Erina uses the LINE Messaging API (a webhook API)
+
+
+*Previous*: [**Usage**](https://github.com/Animenosekai/Project_Erina/wiki/Usage)  
+*Next*: [**API**](https://github.com/Animenosekai/Project_Erina/wiki/API)
