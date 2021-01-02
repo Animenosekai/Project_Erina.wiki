@@ -9,3 +9,4 @@ Here, you will find multiple information about the whole project, as well as the
 - [**`Installation`**](https://github.com/Animenosekai/Project_Erina/wiki/Installation)
 - [**`ErinaAdmin`**](https://github.com/Animenosekai/Project_Erina/wiki/ErinaAdmin)
 - [**`Contribute`**](https://github.com/Animenosekai/Project_Erina/wiki/Contribute)
+- [**`Credits`**](https://github.com/Animenosekai/Project_Erina/wiki/Credits)
