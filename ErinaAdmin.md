@@ -94,7 +94,7 @@ To start configuring ErinaServer, click on a category to open it and edit the va
 ![ErinaAdmin — Config Erina Category](https://i.imgur.com/QgKNLmA.png)
 
 - For list elements, you can delete one by clicking on the `X` button, or add one by going at the end of the list an typing your new element and submitting it by typing enter.
-- Boolean values are represented as ON-OFF switched that you can click.
+- Boolean values are represented as ON-OFF switches that you can click.
 
 The values will all be checked before editing the config.json file.
 
