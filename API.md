@@ -27,6 +27,14 @@ This object contains at least one other object, the `detectionResult` object whi
 
 If not `null`, the `animeResult` object has a docType of `ANILIST` and contains the information about the detected anime (coming from the AniList API or the Erina AniList Caches)
 
+### `GET` /erina/api/auth
+> Gives information about the current user if the API is set to be private
+
+#### Arguments
+- key: The API key to authentificate the user
+- minify: *`Optional`* If you want to minify the response
+- format: *`Optional`* If you want a specific type of response (text, html or json)
+
 ## Private API
 You can define your ErinaAPI endpoints to be private under the `Config` section of ErinaAdmin (under the category `Server`)
 
