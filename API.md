@@ -3,7 +3,7 @@
 
 ErinaServer comes with (for now) one out of the box configured endpoint which you can set as a Public API (with no restrictions, anyone can access it) or as a Private API (which requires a key to access it)
 
-The docs for the APIs are also available at the root of the ErinaAPI endpoint `/erina/api/` (accessible with my server at https://anise-test.herokuapp.com/erina/api). There, you can find examples for the APIs.
+The docs for the APIs are also available at the root of the ErinaAPI endpoint `/erina/api/` (accessible with my server at https://animenosekai.herokuapp.com/erina/api). There, you can find examples for the APIs.
 
 ## Endpoints
 ### `GET` /erina/api/search
