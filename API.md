@@ -32,6 +32,7 @@ If not `null`, the `animeResult` object has a docType of `ANILIST` and contains 
 
 #### Arguments
 - key: The API key to authentificate the user
+- preciseStats: *`Optional`* If you want the endpoint to return precise usage stats (all of the timestamps when the key was used)
 - minify: *`Optional`* If you want to minify the response
 - format: *`Optional`* If you want a specific type of response (text, html or json)
 
